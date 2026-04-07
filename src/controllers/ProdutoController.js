@@ -26,7 +26,7 @@ module.exports = {
             });
         } catch (error) {
             console.error(error);
-            return res.status(500).json({ error: 'Erro ao cadastrar sabOOOOOor.' });
+            return res.status(500).json({ error: error.message });
         }
     }
 };

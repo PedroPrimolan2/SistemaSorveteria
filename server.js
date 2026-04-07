@@ -7,17 +7,20 @@ const app = express();
 
 app.use(express.json());
 
-app.use('/api', produtoRoutes);
 
- //rotas de login e cadastro
 app.use('/api/auth', authRoutes);
 
 app.use('/api', produtoRoutes);
 
 app.use('/api', pedidoRoutes);
 
+// Configuração da Porta
 const PORT = 3000;
 app.listen(PORT, () => {
     console.log(`
-    Servidor rodando em http://localhost:${PORT}`);   
+    ==========================================
+    🍦 Servidor da Sorveteria rodando!
+    🚀 Acesse: http://localhost:${PORT}
+    ==========================================
+    `);   
 });
